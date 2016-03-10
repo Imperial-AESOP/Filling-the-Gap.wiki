@@ -1,6 +1,9 @@
+First, download the source code of JSONlab from: 
+http://www.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files
+
 The code compiling can be both achieved by using a simple command:
 ```matlab
-mcc -m main.m -N -a modaclouds-fg-demand-master/*.m -a jsonlab/*.m
+mcc -m main.m -N -a algorithms/*.m -a jsonlab/*.m
 ```
 
 This will generate an executable file main. Another script which contains all the path information for
