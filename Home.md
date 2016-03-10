@@ -6,3 +6,5 @@ These wiki pages may be relevant to users:
 * [[Configuration File]]: Explain the configuration file .
 * [[Installation]]: The installation steps to use FG.
 * [[Compilation]]: Describe the procedures of compiling the FG.
+
+The manual of FG is available at: https://github.com/Imperial-AESOP/Filling-the-Gap/blob/master/manual.pdf
